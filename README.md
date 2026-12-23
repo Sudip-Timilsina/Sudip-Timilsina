@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Sudip Timilsina 👋</h1>
 
 <p align="center">
-  <b>Computer Engineering student · AI/ML internship candidate</b><br/>
+  <b>Computer Engineering Student · AI/ML Developer</b><br/>
   IOE Pashchimanchal Campus, Tribhuvan University · Pokhara, Nepal 🇳🇵
 </p>
 
