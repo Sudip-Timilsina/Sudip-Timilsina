@@ -122,24 +122,17 @@ class SudipTimilsina:
 </p>
 
 <p align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sudip-Timilsina&layout=compact&bg_color=0a0c10&title_color=5eead4&text_color=e7e9ee&border_color=1e2330&border_radius=12" alt="Top Languages"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sudip-Timilsina&layout=compact&bg_color=0a0c10&title_color=5eead4&text_color=e7e9ee&border_color=1e2330&border_radius=12" alt="Top Languages"/>
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Sudip-Timilsina&theme=tokyonight&utcOffset=5.75" alt="Productive Time"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sudip-Timilsina&bg_color=0a0c10&color=8a92a6&line=5eead4&point=a78bfa&area=true&area_color=5eead4&hide_border=false&custom_title=Contribution%20Activity" alt="Activity Graph" width="96%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sudip-Timilsina&theme=tokyonight" alt="Contribution Activity Summary" width="96%"/>
 </p>
 
 ---
 
-### `05 / achievements`
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Sudip-Timilsina&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&margin-h=10&column=6" alt="GitHub Trophies"/>
-</p>
-
----
-
-### `06 / contribution_snake`
+### `05 / contribution_snake`
 
 <p align="center">
   <picture>
