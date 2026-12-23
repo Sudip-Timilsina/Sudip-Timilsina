@@ -1,59 +1,136 @@
-<h1 align="center">Hi, I'm Sudip Timilsina 👋</h1>
-
+<!-- Animated Header Banner -->
 <p align="center">
-  <b>Computer Engineering Student · AI/ML Developer</b><br/>
-  IOE Pashchimanchal Campus, Tribhuvan University · Pokhara, Nepal 🇳🇵
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0c10,50:1e1b4b,100:0f766e&height=210&section=header&text=Sudip%20Timilsina&fontSize=56&fontColor=e7e9ee&fontAlignY=38&desc=Computer%20Engineering%20Student%20%C2%B7%20AI%2FML%20Developer&descAlignY=62&descSize=18&animation=fadeIn" alt="Sudip Timilsina Banner" width="100%"/>
 </p>
 
+<!-- Animated Typing Tagline -->
+<p align="center">
+  <a href="https://github.com/Sudip-Timilsina">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1000&color=5EEAD4&center=true&vCenter=true&width=720&lines=Building+end-to-end+Machine+Learning+systems;Deep+Learning+%C2%B7+Computer+Vision+%C2%B7+Transformers+%C2%B7+LLMs;From+model+training+to+FastAPI+%26+mobile+deployment;IOE+Pashchimanchal+Campus+%C2%B7+Pokhara%2C+Nepal" alt="Typing SVG"/>
+  </a>
+</p>
+
+<!-- Connect Badges -->
 <p align="center">
   <a href="https://www.linkedin.com/in/sudip-timilsina-30bb75283/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:timilsinasudip980@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <!-- TODO: after deploying your portfolio, uncomment and set your URL
-  <a href="https://YOUR-PORTFOLIO-URL"><img src="https://img.shields.io/badge/Portfolio-0a0c10?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="mailto:timilsinasudip980@gmail.com"><img src="https://img.shields.io/badge/Email-10131a?style=for-the-badge&logo=gmail&logoColor=5eead4" alt="Email"/></a>
+  <a href="https://github.com/Sudip-Timilsina?tab=repositories"><img src="https://img.shields.io/badge/Repositories-10131a?style=for-the-badge&logo=github&logoColor=a78bfa" alt="Repositories"/></a>
+  <!-- Uncomment after deploying your portfolio:
+  <a href="https://YOUR-PORTFOLIO-URL"><img src="https://img.shields.io/badge/Portfolio-0f766e?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   -->
 </p>
 
 ---
 
-### 🧠 About me
+### `01 / about.py`
 
-I build machine learning systems **end to end**, from model training to API and mobile deployment.
-I have hands-on experience with **deep learning, image classification, transformer models and LLM-powered applications**,
-and I'm looking for an **AI/ML internship** where I can apply these skills to real-world engineering and research problems.
+```python
+class SudipTimilsina:
+    role = "Computer Engineering Student | AI/ML Developer"
+    campus = "IOE Pashchimanchal Campus, Tribhuvan University"
+    location = "Pokhara, Nepal 🇳🇵"
+    graduating = 2027
 
-### 🚀 Featured projects
+    focus_areas = [
+        "Deep Learning & Computer Vision",
+        "Transformers & NLP",
+        "LLM-Powered Applications",
+        "End-to-End ML Serving (FastAPI · Django · Expo)",
+    ]
 
-| Project | What it does | Stack |
-|---|---|---|
-| 🍅 [**Tomato Disease Prediction App**](https://github.com/Sudip-Timilsina/Tomato_Disesea_prediction_app) | Identifies **10 tomato disease classes** from a leaf photo with **95.31% test accuracy**; model served by FastAPI to a mobile app | `Python` `TensorFlow` `ResNet` `FastAPI` `Expo` |
-| 🔁 [**Transformer from Scratch**](https://github.com/Sudip-Timilsina/transformer_model) | Full implementation of *Attention Is All You Need* in PyTorch, trained for English → Hungarian translation | `Python` `PyTorch` `TensorBoard` |
-| 📚 [**Smart Book Recommender**](https://github.com/Sudip-Timilsina/Book-Recommender) | LLM-powered semantic book search with emotion and genre filtering (MiniLM embeddings + Chroma + LangChain) | `Python` `LangChain` `Sentence-Transformers` `Django` |
-| 🏦 [**Bank Customer Churn Prediction**](https://github.com/Sudip-Timilsina/Predicting-Bank-Customer-Churn-Using-Machine-Learning-Techniques) | Tuned SVM classifier with class-imbalance handling to predict customer churn | `Python` `scikit-learn` `Jupyter` |
+    philosophy = "Train models that work in notebooks — then ship them to real users."
+```
 
-### 🛠️ Tech stack
+---
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+### `02 / featured_projects`
 
-### 📊 GitHub stats
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🍅 <a href="https://github.com/Sudip-Timilsina/Tomato_Disesea_prediction_app">Tomato Disease Prediction App</a></h3>
+      <p>
+        End-to-end computer vision diagnosis system: a custom <b>ResNet</b> classifier identifies <b>10 tomato leaf disease classes</b> with <b>95.31% test accuracy</b>, served via <b>FastAPI</b> to a mobile app.
+      </p>
+      <p>
+        <code>Python</code> <code>TensorFlow</code> <code>ResNet</code> <code>FastAPI</code> <code>Expo</code>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔁 <a href="https://github.com/Sudip-Timilsina/transformer_model">Transformer from Scratch</a></h3>
+      <p>
+        Complete PyTorch implementation of <i>Attention Is All You Need</i> (<b>6+6 layers</b>, <code>d_model=512</code>, <b>8 heads</b>) trained for English → Hungarian translation on <code>opus_books</code> with custom tokenizers & TensorBoard logging.
+      </p>
+      <p>
+        <code>Python</code> <code>PyTorch</code> <code>Hugging Face</code> <code>TensorBoard</code>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📚 <a href="https://github.com/Sudip-Timilsina/Book-Recommender">Smart Book Recommender (LLM)</a></h3>
+      <p>
+        Semantic book discovery powered by <code>all-MiniLM-L6-v2</code> embeddings, <b>LangChain</b> & <b>Chroma</b> vector search, with zero-shot genre tagging, emotion filtering, and a <b>Django</b> interface.
+      </p>
+      <p>
+        <code>Python</code> <code>LangChain</code> <code>Chroma</code> <code>Transformers</code> <code>Django</code>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏦 <a href="https://github.com/Sudip-Timilsina/Predicting-Bank-Customer-Churn-Using-Machine-Learning-Techniques">Bank Customer Churn Prediction</a></h3>
+      <p>
+        Classical ML pipeline tackling bank customer retention: preprocessing, class-imbalance handling, and a hyperparameter-tuned <b>SVM</b> classifier for churn prediction.
+      </p>
+      <p>
+        <code>Python</code> <code>scikit-learn</code> <code>SVM</code> <code>Jupyter</code>
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### `03 / tech_stack`
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Sudip-Timilsina&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sudip-Timilsina&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+  <b>AI / ML & Data</b><br/><br/>
+  <img src="https://img.shields.io/badge/PyTorch-10131a?style=for-the-badge&logo=pytorch&logoColor=EE4C2C" alt="PyTorch"/>
+  <img src="https://img.shields.io/badge/TensorFlow-10131a?style=for-the-badge&logo=tensorflow&logoColor=FF6F00" alt="TensorFlow"/>
+  <img src="https://img.shields.io/badge/scikit--learn-10131a?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" alt="scikit-learn"/>
+  <img src="https://img.shields.io/badge/Hugging%20Face-10131a?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Hugging Face"/>
+  <img src="https://img.shields.io/badge/LangChain-10131a?style=for-the-badge&logo=langchain&logoColor=5eead4" alt="LangChain"/>
 </p>
 
-### 🎓 Education
+<p align="center">
+  <b>Languages & Serving</b><br/><br/>
+  <img src="https://img.shields.io/badge/Python-10131a?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python"/>
+  <img src="https://img.shields.io/badge/C++-10131a?style=for-the-badge&logo=cplusplus&logoColor=00599C" alt="C++"/>
+  <img src="https://img.shields.io/badge/JavaScript-10131a?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/FastAPI-10131a?style=for-the-badge&logo=fastapi&logoColor=009688" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/Django-10131a?style=for-the-badge&logo=django&logoColor=44B78B" alt="Django"/>
+  <img src="https://img.shields.io/badge/React-10131a?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/Expo-10131a?style=for-the-badge&logo=expo&logoColor=ffffff" alt="Expo"/>
+  <img src="https://img.shields.io/badge/Git-10131a?style=for-the-badge&logo=git&logoColor=F05032" alt="Git"/>
+</p>
 
-- **B.E. Computer Engineering**, IOE Pashchimanchal Campus, Tribhuvan University (expected 2027), GPA 3.85 / 4.0
+---
 
-### 📫 Let's connect
+### `04 / github_analytics`
 
-I'm open to AI/ML internships. Reach me on [LinkedIn](https://www.linkedin.com/in/sudip-timilsina-30bb75283/) or at **timilsinasudip980@gmail.com**.
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Sudip-Timilsina&show_icons=true&bg_color=0a0c10&title_color=5eead4&text_color=e7e9ee&icon_color=a78bfa&border_color=1e2330&border_radius=12" alt="GitHub Stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sudip-Timilsina&layout=compact&bg_color=0a0c10&title_color=5eead4&text_color=e7e9ee&border_color=1e2330&border_radius=12" alt="Top Languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Sudip-Timilsina&background=0a0c10&border=1e2330&ring=5eead4&fire=a78bfa&currStreakLabel=5eead4&sideLabels=e7e9ee&currStreakNum=e7e9ee&sideNums=e7e9ee&dates=8a92a6&border_radius=12" alt="GitHub Streak"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sudip-Timilsina&bg_color=0a0c10&color=8a92a6&line=5eead4&point=a78bfa&area=true&area_color=5eead4&hide_border=false&custom_title=Contribution%20Activity" alt="Activity Graph" width="96%"/>
+</p>
+
+<!-- Footer Wave -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,50:1e1b4b,100:0a0c10&height=110&section=footer" alt="Footer Wave" width="100%"/>
+</p>
