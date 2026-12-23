@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sudiptimilsina"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/sudip-timilsina-30bb75283/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:timilsinasudip980@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <!-- TODO: after deploying your portfolio, uncomment and set your URL
   <a href="https://YOUR-PORTFOLIO-URL"><img src="https://img.shields.io/badge/Portfolio-0a0c10?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
@@ -56,4 +56,4 @@ and I'm looking for an **AI/ML internship** where I can apply these skills to re
 
 ### 📫 Let's connect
 
-I'm open to AI/ML internships. Reach me on [LinkedIn](https://www.linkedin.com/in/sudiptimilsina) or at **timilsinasudip980@gmail.com**.
+I'm open to AI/ML internships. Reach me on [LinkedIn](https://www.linkedin.com/in/sudip-timilsina-30bb75283/) or at **timilsinasudip980@gmail.com**.
