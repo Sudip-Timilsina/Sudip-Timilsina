@@ -12,13 +12,11 @@
 
 <!-- Social Links + Profile Views -->
 <p align="center">
+  <a href="https://sudiptimilsina.com.np"><img src="https://img.shields.io/badge/Portfolio-f59e0b?style=for-the-badge&logo=vercel&logoColor=06070a" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/sudip-timilsina-30bb75283/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:timilsinasudip980@gmail.com"><img src="https://img.shields.io/badge/Email-10131a?style=for-the-badge&logo=gmail&logoColor=5eead4" alt="Email"/></a>
   <a href="https://github.com/Sudip-Timilsina?tab=repositories"><img src="https://img.shields.io/badge/Repositories-10131a?style=for-the-badge&logo=github&logoColor=a78bfa" alt="Repositories"/></a>
   <img src="https://komarev.com/ghpvc/?username=Sudip-Timilsina&label=Profile%20Views&color=0f766e&style=for-the-badge" alt="Profile Views"/>
-  <!-- Uncomment after deploying your portfolio:
-  <a href="https://YOUR-PORTFOLIO-URL"><img src="https://img.shields.io/badge/Portfolio-0f766e?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  -->
 </p>
 
 ---
